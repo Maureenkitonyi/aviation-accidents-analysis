@@ -1,0 +1,18 @@
+# Ignore data files (too large for GitHub)
+data/*.csv
+data/*.xlsx
+
+# Ignore Jupyter notebook checkpoints
+**/.ipynb_checkpoints
+
+# Ignore system files
+.DS_Store
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore all notebooks by default
+notebooks/*
+
+# But allow this specific notebook
+!notebooks/aviation_accident_analysis.ipynb

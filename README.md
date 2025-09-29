@@ -1,26 +1,62 @@
 # Phase 1 Project: Aviation Accident Analysis
 
-##  Project Summary
-The **Aviation Accident NTSB dataset** from Kaggle is analyzed in this project.  
-Examining patterns, trends, and insights from aviation accident reports—such as accident causes, aircraft models, fatalities, and accident frequency over time—is the aim.
+##  Overview 
+This project analyzes the Aviation Accident NTSB dataset from Kaggle.
+The goal is to examine patterns, trends, and insights from aviation accident reports—such as accident causes, aircraft models, fatalities, and accident frequency over time—to support data-driven decision-making.
 
 ##  Business Understanding
+Stakeholder: Head of the Aviation Division
 
+Business Problem:
+The company is entering the aviation industry but lacks clear insight into the risks of different aircraft. To guide safe and strategic investments, we need to identify which aircraft makes pose the highest and lowest risks
 
 ### Key Business Questions
 
+1. Which aircraft makes have the highest vs. lowest accident risk?
+2. How have aviation accidents changed over time?
+3. How does fatal vs. non-fatal accidents compare?
+
+
 
 ## Data Understanding and Analysis
-**Source of Data:**  https://www.kaggle.com/datasets/yassereleraky/aviation-accident-ntsb
+### Source:  https://www.kaggle.com/datasets/yassereleraky/aviation-accident-ntsb
 
-**Description of Data:** 
-- Rows: 88,889  
-- Columns: 31, including Event.Id, Event.Date, Location, Country, Aircraft details, Injury Severity, Latitude, Longitude, etc.  
-- Data contains missing values in some columns which have been handled appropriately  
+### Description of Data:** 
+- Rows: ~88,889
+- Columns: 31 (e.g., event details, aircraft details, injuries, weather, location)
+- Timeframe: 1962–2023
+- Missing values handled appropriately during cleaning
 
 **Data Cleaning & Preparation:**
-
+- Standardized column names
+- Converted dates and extracted year
+- Dropped less relevant columns (e.g., schedule, far_description, air_carrier)
+- Created an is_fatal column to separate fatal vs. non-fatal accidents
 
 ##  Visualizations
 
+1. Fatal vs. Non-Fatal Accidents – bar chart showing severity split
+2. Accidents Over Time – line chart showing yearly trends
+3. Make Risk – bar chart of accident counts by aircraft make
+
 ##  Conclusion
+Based on the analysis:
+
+- Accident frequency has declined over time, but fatalities remain a concern.
+- Most accidents are non-fatal, yet fatal ones pose a higher business risk.
+- Some makes and models consistently appear in more accidents, while others show safer records.
+
+## Recommendations
+- Choose aircraft from makers with a lower accident history.
+- Monitor weather risks since poor conditions contribute to accidents.
+- Factor in the purpose of the flight and the engine type when assessing safety.
+
+## Next Steps
+- Conduct deeper geographic analysis using latitude/longitude to spot accident hotspots.
+- Explore injury data in more detail.
+- Compare safety by flight purpose (training, personal, commercial).
+
+## Author
+Name: Maureen Kitonyi
+GitHub: [Your GitHub Profile Link]
+LinkedIn: [Your LinkedIn Profile Link]

@@ -58,5 +58,3 @@ Based on the analysis:
 
 ## Author
 Name: Maureen Kitonyi
-GitHub: [Your GitHub Profile Link]
-LinkedIn: [Your LinkedIn Profile Link]

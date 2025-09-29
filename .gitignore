@@ -1,18 +1,24 @@
-# Ignore data files (too large for GitHub)
+
+# Project .gitignore
+
+# Data files (too large for GitHub)
 data/*.csv
 data/*.xlsx
 
-# Ignore Jupyter notebook checkpoints
+# Jupyter notebook checkpoints
 **/.ipynb_checkpoints
 
-# Ignore system files
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS system files
 .DS_Store
 
-# Ignore VS Code settings
+# VS Code settings
 .vscode/
 
-# Ignore all notebooks by default
-notebooks/*
-
-# But allow this specific notebook
-!notebooks/aviation_accident_analysis.ipynb
+# Accidental saves
+.gitignore.save

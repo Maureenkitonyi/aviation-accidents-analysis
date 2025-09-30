@@ -35,9 +35,18 @@ The company is entering the aviation industry but lacks clear insight into the r
 
 ##  Visualizations
 
-1. Fatal vs. Non-Fatal Accidents – bar chart showing severity split
-2. Accidents Over Time – line chart showing yearly trends
-3. Make Risk – bar chart of accident counts by aircraft make
+### 1. Fatal vs. Non-Fatal Accidents
+Most accidents are non-fatal, but fatal accidents remain a high-risk factor for business decisions.
+![Fatal vs Non-Fatal Accidents](Images/fatal_vs_nonfatal.png)
+
+
+### 2. Accidents Over Time 
+Accident frequency has generally declined over time, showing improvements in aviation safety.
+![Accidents Over Time](Images/accidents_over_time.png)
+
+### 3. Top 10 Aircraft Makes with Most Accidents
+Certain makes consistently appear in more accidents, highlighting higher business risk.
+![Top 10 Aircraft Makes](Images/top_10_aircraft_makes.png)
 
 ##  Conclusion
 Based on the analysis:

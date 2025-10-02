@@ -49,7 +49,7 @@ Certain makes consistently appear in more accidents, highlighting higher busines
 ![Top 10 Aircraft Makes](Images/top_10_aircraft_makes.png)
 
 ##  Conclusion
-Based on the analysis:
+
 
 - Accident frequency has declined over time, but fatalities remain a concern.
 - Most accidents are non-fatal, yet fatal ones pose a higher business risk.

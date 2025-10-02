@@ -22,3 +22,6 @@ __pycache__/
 
 # Accidental saves
 .gitignore.save
+
+# Ignore HTML exports from Jupyter
+notebooks/student.html

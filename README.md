@@ -65,5 +65,8 @@ Certain makes consistently appear in more accidents, highlighting higher busines
 - Explore injury data in more detail.
 - Compare safety by flight purpose (training, personal, commercial).
 
+## Interactive Dashboard
+https://public.tableau.com/views/Phase1_Aviation_Accidents/AviationAccidentRiskDashboard19622023?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
 ## Author
 Name: Maureen Kitonyi

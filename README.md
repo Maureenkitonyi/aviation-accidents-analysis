@@ -68,5 +68,8 @@ Certain makes consistently appear in more accidents, highlighting higher busines
 ## Interactive Dashboard
 https://public.tableau.com/views/Phase1_Aviation_Accidents/AviationAccidentRiskDashboard19622023?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
+## Slides presentation
+https://docs.google.com/presentation/d/1YFkbklt27sux19G3fXTVWPVg3eMU1yfO33k4gH4w8bM/edit?slide=id.p#slide=id.p
+
 ## Author
 Name: Maureen Kitonyi

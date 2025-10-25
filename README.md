@@ -48,6 +48,14 @@ Accident frequency has generally declined over time, showing improvements in avi
 Certain makes consistently appear in more accidents, highlighting higher business risk.
 ![Top 10 Aircraft Makes](Images/top_10_aircraft_makes.png)
 
+### 4. Geographic Accident Density (Latitude vs Longitude)
+This heatmap shows where accidents are most concentrated based on latitude and longitude.
+Darker red areas represent regions with more reported accidents.
+Most accidents cluster across the continental United States, aligning with areas of higher air traffic.
+
+![Geographic Accident Density](Images/geographic_accident_density.png)
+
+
 ##  Conclusion
 
 
